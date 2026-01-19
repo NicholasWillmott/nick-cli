@@ -1,0 +1,16 @@
+{
+  "name": "@nickwillmott/nick-cli",
+  "version": "1.0.0",
+  "exports": "./main.ts",
+  "imports": {
+    "@std/cli": "jsr:@std/cli@^1.0.7"
+  },
+  "compilerOptions": {
+    "strict": true
+  },
+  "tasks": {
+    "dev": "deno run --allow-all main.ts",
+    "check": "deno check main.ts",
+    "build": "deno compile --allow-all -o nick-cli main.ts"
+  }
+}
